@@ -70,4 +70,4 @@ Les utilisateurs verront la mise à jour au prochain lancement.
 
 ## Licence
 
-MIT
+[GPL-3.0](LICENSE)
